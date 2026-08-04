@@ -1,0 +1,50 @@
+# 🚀 Quick GitHub Pages Deployment Guide 
+ 
+## 1. Setup package.json 
+ 
+Add homepage and deploy scripts: 
+ 
+json 
+{ 
+  "homepage": "[https://mhdhamka.github.io/DevSandBox](https://mhdhamka.github.io/DevSandBox)", 
+  "scripts": { 
+    "predeploy": "npm run build", 
+    "deploy": "gh-pages -d build" 
+  } 
+} 
+  
+ 
+Install gh-pages: 
+ 
+bash 
+npm install gh-pages --save-dev 
+  
+ 
+--- 
+ 
+## 2. Deploy 
+ 
+Run in VS Code terminal: 
+ 
+bash 
+npm run deploy 
+  
+ 
+--- 
+ 
+## 3. First-Time GitHub Setup 
+ 
+1. Go to Repo Settings ➔ Pages. 
+2. Set Source to Deploy from a branch. 
+3. Set Branch to gh-pages / /(root) ➔ Save. 
+ 
+Live URL: https://mhdhamka.github.io/DevSandBox 
+ 
+--- 
+ 
+## ⚡ Quick Fixes 
+ 
+* `gh-pages branch exists`: Run npx gh-pages-clean then npm run deploy. 
+* `GH013: Push secrets`: Move API keys to .env (`REACT_APP_KEY=...`) and add .env to .gitignore. 
+ 
+``` 
