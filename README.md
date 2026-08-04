@@ -47,9 +47,10 @@
 
 ## 🛠️ Tech Stack
 
-* **Frontend:** React.js, JavaScript (ES6+), Bootstrap 5, Custom CSS3 Keyframes & Glow Utilities
+* **Frontend:** React.js, JavaScript (ES6+), Bootstrap 5, Tailwind CSS, Custom CSS3 Keyframes & Glow Utilities
+* **Animations:** Framer Motion
 * **Icons & Assets:** React Icons / Lucide Icons, SVG Tech Badges
-* **State Management & Context:** React Context API (`ThemeContext.js`)
+* **State Management & Dynamic UI:** React State / Custom Theme Manager (`ThemeCustomizer.js`)
 
 ---
 
