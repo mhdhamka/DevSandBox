@@ -1,4 +1,4 @@
-# 🚀 Quick GitHub Pages Deployment Guide 
+# Quick GitHub Pages Deployment Guide 
  
 ## 1. Setup package.json 
  
@@ -42,7 +42,7 @@ Live URL: https://mhdhamka.github.io/DevSandBox
  
 --- 
  
-## ⚡ Quick Fixes 
+## Quick Fixes 
  
 * `gh-pages branch exists`: Run npx gh-pages-clean then npm run deploy. 
 * `GH013: Push secrets`: Move API keys to .env (`REACT_APP_KEY=...`) and add .env to .gitignore. 
