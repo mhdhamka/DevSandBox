@@ -1,0 +1,179 @@
+/* ==========================================
+   ABOUT PAGE TERMINAL STYLESHEET
+   ========================================== */
+
+:root {
+  --terminal-green: #00ff66;
+  --terminal-cyan: #00f0ff;
+  --terminal-purple: #c95bf5;
+  --terminal-bg: rgba(10, 4, 22, 0.85);
+  --terminal-border: rgba(165, 136, 192, 0.2);
+}
+
+/* Page Section Layout */
+.about-section {
+  padding-top: 130px !important;
+  padding-bottom: 80px !important;
+}
+
+/* Command Prompt Section Tags */
+.terminal-section-tag {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+}
+
+.terminal-prefix {
+  color: var(--terminal-cyan) !important;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.terminal-command {
+  color: var(--terminal-green) !important;
+  font-weight: 600;
+}
+
+.terminal-path {
+  color: #cbd5e1;
+}
+
+/* Status Glow Accent */
+.badge-status-glow {
+  color: var(--terminal-green) !important;
+  text-shadow: 0 0 10px rgba(0, 255, 102, 0.4);
+}
+
+/* Terminal Glassmorphic Cards */
+.terminal-card {
+  background: var(--terminal-bg) !important;
+  border: 1px solid var(--terminal-border) !important;
+  backdrop-filter: blur(14px);
+  border-radius: 14px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+.terminal-card-header {
+  background: rgba(0, 0, 0, 0.5) !important;
+  border-bottom: 1px solid var(--terminal-border) !important;
+}
+
+/* Navigation Pills */
+.terminal-nav-pills {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid var(--terminal-border);
+}
+
+.terminal-pill-link {
+  color: #94a3b8 !important;
+  font-size: 0.85rem !important;
+  border-radius: 50px !important;
+  padding: 4px 16px !important;
+  transition: all 0.3s ease !important;
+}
+
+.terminal-pill-link:hover,
+.terminal-pill-link.active {
+  background: rgba(201, 91, 245, 0.25) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 12px rgba(201, 91, 245, 0.3) !important;
+}
+
+.terminal-tab-pill {
+  color: #94a3b8 !important;
+  font-size: 0.85rem !important;
+  border-radius: 8px !important;
+  padding: 6px 14px !important;
+}
+
+.terminal-tab-pill.active {
+  background: rgba(0, 240, 255, 0.15) !important;
+  border: 1px solid var(--terminal-cyan) !important;
+  color: var(--terminal-cyan) !important;
+}
+
+/* Quote & Bio Box */
+.terminal-quote-box {
+  background: rgba(0, 0, 0, 0.4);
+  border-left: 3px solid var(--terminal-purple);
+}
+
+/* Interactive CLI Executable Box */
+.terminal-cli-window {
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid var(--terminal-border);
+  min-height: 220px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.terminal-log-cmd {
+  color: #f59e0b;
+}
+
+.terminal-log-info {
+  color: var(--terminal-cyan);
+}
+
+.terminal-log-res {
+  color: #e2e8f0;
+}
+
+.terminal-cli-input {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  outline: none;
+  font-size: 0.88rem;
+}
+
+/* Tech & Tools Grid Cards */
+.terminal-tech-card {
+  background: var(--terminal-bg);
+  border: 1px solid var(--terminal-border);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.terminal-tech-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--terminal-purple);
+  box-shadow: 0 8px 20px rgba(201, 91, 245, 0.25);
+}
+
+.tech-icon-img {
+  max-height: 48px;
+  object-fit: contain;
+}
+
+.tech-icons-text {
+  color: #cbd5e1;
+}
+
+/* Stats Row & Arch Block */
+.terminal-stat-row {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--terminal-border);
+}
+
+.terminal-arch-block {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--terminal-border);
+  text-align: center;
+}
+
+/* Primary Terminal Action Button */
+.terminal-btn-primary {
+  background: rgba(0, 240, 255, 0.1) !important;
+  border: 1px solid var(--terminal-cyan) !important;
+  color: var(--terminal-cyan) !important;
+  border-radius: 50px !important;
+  transition: all 0.3s ease !important;
+}
+
+.terminal-btn-primary:hover {
+  background: var(--terminal-cyan) !important;
+  color: #000000 !important;
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.4) !important;
+}

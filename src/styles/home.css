@@ -1,0 +1,186 @@
+/* ==========================================
+   TERMINAL HOMEPAGE & ABOUT STYLES
+   ========================================== */
+
+:root {
+  --terminal-green: #00ff66;
+  --terminal-purple: #c95bf5;
+  --terminal-bg: rgba(10, 4, 22, 0.85);
+  --terminal-border: rgba(165, 136, 192, 0.2);
+}
+
+/* Status Badge */
+.terminal-status-badge {
+  background: rgba(10, 4, 22, 0.8);
+  border: 1px solid rgba(0, 255, 102, 0.25);
+  padding: 6px 16px;
+  border-radius: 50px;
+  backdrop-filter: blur(8px);
+  font-family: 'Fira Code', monospace;
+  font-size: 0.85rem;
+}
+
+.badge-status-glow {
+  color: var(--terminal-green);
+  font-weight: 700;
+  text-shadow: 0 0 8px rgba(0, 255, 102, 0.4);
+}
+
+/* Section Header Tags */
+.terminal-section-tag {
+  font-family: 'Fira Code', monospace;
+  font-size: 1.1rem;
+  background: rgba(10, 4, 22, 0.7);
+  border: 1px solid var(--terminal-border);
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 8px;
+}
+
+.terminal-prefix {
+  color: var(--terminal-green);
+  font-weight: 700;
+}
+
+.terminal-command {
+  color: var(--terminal-purple);
+  margin-left: 4px;
+}
+
+.terminal-path {
+  color: #ffffff;
+}
+
+.terminal-subtext {
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+/* Typewriter Terminal Box */
+.typewriter-container {
+  background: rgba(10, 4, 22, 0.9);
+  border: 1px solid var(--terminal-border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Graphic Cards & Containers */
+.hero-graphic-card, 
+.terminal-avatar-wrapper {
+  background: var(--terminal-bg);
+  border: 1px solid var(--terminal-border);
+  border-radius: 12px;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(0, 255, 102, 0.05);
+}
+
+.terminal-card-header {
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.terminal-file-title {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.8rem;
+  color: #a588c0;
+}
+
+/* Terminal Buttons */
+.terminal-btn-primary {
+  background: rgba(0, 255, 102, 0.1) !important;
+  border: 1px solid var(--terminal-green) !important;
+  color: var(--terminal-green) !important;
+  border-radius: 50px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+}
+
+.terminal-btn-primary:hover {
+  background: rgba(0, 255, 102, 0.25) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 15px rgba(0, 255, 102, 0.3) !important;
+  transform: translateY(-2px);
+}
+
+.terminal-btn-secondary {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid var(--terminal-border) !important;
+  color: #ffffff !important;
+  border-radius: 50px !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+}
+
+.terminal-btn-secondary:hover {
+  background: rgba(201, 91, 245, 0.15) !important;
+  border-color: var(--terminal-purple) !important;
+  color: var(--terminal-purple) !important;
+  transform: translateY(-2px);
+}
+
+/* Bullet Items */
+.terminal-bullet-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: #e2e8f0;
+}
+
+/* Cards & Badges */
+.terminal-card {
+  background: var(--terminal-bg) !important;
+  border: 1px solid var(--terminal-border) !important;
+  border-radius: 12px !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.terminal-badge {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #cbd5e1 !important;
+  font-weight: 400 !important;
+  font-family: 'Fira Code', monospace;
+}
+
+/* Social Box Icons */
+.social-icon-box {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--terminal-border);
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon-box:hover {
+  background: rgba(0, 255, 102, 0.15);
+  border-color: var(--terminal-green);
+  color: var(--terminal-green);
+  box-shadow: 0 0 12px rgba(0, 255, 102, 0.3);
+  transform: translateY(-3px);
+}
+
+/* Dot controls */
+.terminal-dots .dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+.dot.red { background: #ff5f56; }
+.dot.yellow { background: #ffbd2e; }
+.dot.green { background: #27c93f; }

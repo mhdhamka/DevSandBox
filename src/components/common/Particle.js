@@ -5,6 +5,15 @@ function Particle() {
   return (
     <Particles
       id="tsparticles"
+      style={{
+        position: "absolute",
+        top: 0,
+        left: 0,
+        width: "100%",
+        height: "100%",
+        zIndex: 0,
+        pointerEvents: "none", 
+      }}
       params={{
         particles: {
           number: {
@@ -36,7 +45,7 @@ function Particle() {
         interactivity: {
           events: {
             onclick: {
-              enable: true,
+              enable: false, 
               mode: "push",
             },
           },

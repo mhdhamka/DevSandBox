@@ -1,0 +1,167 @@
+/* ==========================================
+   PROJECTS TERMINAL PAGE STYLES
+   ========================================== */
+
+:root {
+  --terminal-green: #00ff66;
+  --terminal-purple: #c95bf5;
+  --terminal-bg: rgba(10, 4, 22, 0.85);
+  --terminal-border: rgba(165, 136, 192, 0.2);
+}
+
+/* Page Section Background */
+.project-section {
+  padding-top: 130px !important;
+  padding-bottom: 80px !important;
+}
+
+.project-heading {
+  font-size: 2.3em !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+}
+
+/* Copilot Search Card Container */
+.terminal-search-card {
+  background: var(--terminal-bg);
+  border: 1px solid var(--terminal-border);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.terminal-copilot-label {
+  color: var(--terminal-green);
+}
+
+/* Input Group Styles */
+.terminal-input-group {
+  border: 1px solid var(--terminal-border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.terminal-input-icon {
+  background: transparent !important;
+  border: none !important;
+  color: #94a3b8 !important;
+}
+
+.terminal-input-field {
+  background: transparent !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-size: 0.95rem;
+}
+
+.terminal-input-field::placeholder {
+  color: #64748b;
+}
+
+.terminal-clear-btn {
+  color: #94a3b8 !important;
+  text-decoration: none !important;
+}
+
+.terminal-clear-btn:hover {
+  color: #ffffff !important;
+}
+
+/* Badges & Tags */
+.terminal-preset-badge {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--terminal-border);
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.terminal-preset-badge:hover {
+  background: rgba(0, 255, 102, 0.15);
+  border-color: var(--terminal-green);
+  color: var(--terminal-green);
+}
+
+/* Tag Filter Pills */
+.terminal-filter-pill {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid var(--terminal-border) !important;
+  color: #cbd5e1 !important;
+  border-radius: 50px !important;
+  font-size: 0.8rem !important;
+  padding: 4px 14px !important;
+  transition: all 0.3s ease !important;
+}
+
+.terminal-filter-pill:hover,
+.terminal-filter-pill.active {
+  background: rgba(201, 91, 245, 0.2) !important;
+  border-color: var(--terminal-purple) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 12px rgba(201, 91, 245, 0.3) !important;
+}
+
+/* Modal Styling */
+.terminal-modal-content {
+  background: rgba(10, 4, 22, 0.95) !important;
+  border: 1px solid var(--terminal-border) !important;
+  border-radius: 14px !important;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+}
+
+.terminal-modal-header {
+  border-bottom: 1px solid var(--terminal-border) !important;
+}
+
+.terminal-badge-type {
+  background: rgba(0, 255, 102, 0.15) !important;
+  border: 1px solid var(--terminal-green) !important;
+  color: var(--terminal-green) !important;
+  font-family: 'Fira Code', monospace;
+}
+
+.terminal-modal-tabs {
+  background: rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid var(--terminal-border);
+}
+
+.terminal-tab-link {
+  color: #94a3b8 !important;
+  font-size: 0.85rem !important;
+  border: none !important;
+  padding: 8px 16px !important;
+  transition: color 0.2s ease !important;
+}
+
+.terminal-tab-link.active {
+  background: transparent !important;
+  color: var(--terminal-green) !important;
+  border-bottom: 2px solid var(--terminal-green) !important;
+}
+
+/* Modal Body Content Blocks */
+.terminal-code-block {
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid var(--terminal-border);
+  border-radius: 8px;
+  color: #27c93f;
+  max-height: 280px;
+}
+
+.terminal-analysis-block {
+  background: rgba(201, 91, 245, 0.05);
+  border: 1px solid rgba(201, 91, 245, 0.2);
+  border-radius: 8px;
+}
+
+.terminal-arch-block {
+  background: rgba(0, 255, 102, 0.03);
+  border: 1px solid rgba(0, 255, 102, 0.15);
+  border-radius: 8px;
+}
+
+.terminal-modal-footer {
+  border-top: 1px solid var(--terminal-border) !important;
+}
