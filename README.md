@@ -35,7 +35,7 @@
 ## ✨ Key Features
 
 * **🎛️ Dynamic Theme & Accent Engine:** On-the-fly accent color swatches allowing users to customize UI glow states across the platform.
-* **🤖 Copilot Smart Filter:** Query and preset filters (*Full-Stack Web App, GIS Mapping, MySQL Relational Schema, C++ OOP*) to instantly surface targeted engineering projects.
+* **🤖 Copilot Smart Filter:** Query and preset filters to instantly surface targeted engineering projects.
 * **🔍 Project Modal Inspector:**
   * **Source Snippets:** Live code snippets directly embedded in the UI.
   * **AI Analysis:** Automated breakdown of core logic and database optimization strategies.
@@ -47,7 +47,7 @@
 
 ## 🛠️ Tech Stack
 
-* **Frontend:** React.js, JavaScript (ES6+), Bootstrap 5, Tailwind CSS, Custom CSS3 Keyframes & Glow Utilities
+* **Frontend:** React.js, JavaScript, Bootstrap 5, Tailwind CSS, Custom CSS3 Keyframes & Glow Utilities
 * **Animations:** Framer Motion
 * **Icons & Assets:** React Icons / Lucide Icons, SVG Tech Badges
 * **State Management & Dynamic UI:** React State / Custom Theme Manager (`ThemeCustomizer.js`)
