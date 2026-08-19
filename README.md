@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ DevSandBox Engine
+# DevSandBox Engine
 
 **An interactive, terminal-inspired developer portfolio platform featuring live spec analytics, AI-assisted project discovery, and architecture deep-dives.**
 
@@ -14,13 +14,13 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 **DevSandBox Engine** breaks away from static, cookie-cutter portfolios. Built with a high-contrast cyberpunk dark aesthetic, it functions as an interactive developer workspace. Visitors can filter projects using natural language **AI Copilot presets**, inspect source code snippets, and review system architecture pipelines in real time.
 
 ---
 
-## 📸 Interactive Inspector Preview
+## Interactive Inspector Preview
 
 <div align="center">
 
@@ -32,20 +32,20 @@
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-* **🎛️ Dynamic Theme & Accent Engine:** On-the-fly accent color swatches allowing users to customize UI glow states across the platform.
-* **🤖 Copilot Smart Filter:** Query and preset filters to instantly surface targeted engineering projects.
-* **🔍 Project Modal Inspector:**
+* **Dynamic Theme & Accent Engine:** On-the-fly accent color swatches allowing users to customize UI glow states across the platform.
+* **Copilot Smart Filter:** Query and preset filters to instantly surface targeted engineering projects.
+* **Project Modal Inspector:**
   * **Source Snippets:** Live code snippets directly embedded in the UI.
   * **AI Analysis:** Automated breakdown of core logic and database optimization strategies.
   * **Architecture Pipeline:** Step-by-step visual map of backend/frontend data flow.
-* **⚡ Live Engine Telemetry:** Real-time metrics displaying system uptime, API response latency, and domain focus.
-* **🛸 Cyberpunk Preloader:** Animated loader with glowing ring visualizer for smooth state transitions.
+* **Live Engine Telemetry:** Real-time metrics displaying system uptime, API response latency, and domain focus.
+* **Cyberpunk Preloader:** Animated loader with glowing ring visualizer for smooth state transitions.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Frontend:** React.js, JavaScript, Bootstrap 5, Tailwind CSS, Custom CSS3 Keyframes & Glow Utilities
 * **Animations:** Framer Motion
@@ -54,7 +54,7 @@
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 DevSandBox/
@@ -81,7 +81,7 @@ DevSandBox/
 └── README.md
 ```
 ---
-⭐ If you found this project interesting, consider giving it a star!
+If you found this project interesting, consider giving it a star!
 
 Crafted with ⚡ by mhdhamka
 
