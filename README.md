@@ -4,7 +4,7 @@
 
 **An interactive, terminal-inspired developer portfolio platform featuring live spec analytics, AI-assisted project discovery, and architecture deep-dives.**
 
-[Live Demo](https://localhost:3000) · [Report Bug](https://github.com) · [Request Feature](https://github.com)
+[Live Demo](https://mhdhamka.github.io/DevSandBox/) · [Report Bug](https://github.com) · [Request Feature](https://github.com)
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![React](https://img.shields.io/badge/React-18.x-61dafb?logo=react)
